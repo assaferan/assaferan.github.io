@@ -1,0 +1,40 @@
+title: Eran Assaf
+description: Astrophysics and number theory — algorithms, computation and discovery.
+author: Eran Assaf
+email: eran.assaf@weizmann.ac.il
+url: "https://assaferan.github.io"
+baseurl: ""
+
+# Top navigation, in order
+nav:
+  - title: About
+    url: /
+  - title: Publications
+    url: /publications/
+  - title: Talks
+    url: /talks/
+  - title: Software
+    url: /software/
+  - title: Teaching
+    url: /teaching/
+  - title: Blog
+    url: /blog/
+  - title: CV
+    url: /cv/
+
+permalink: /blog/:year/:month/:title/
+markdown: kramdown
+kramdown:
+  math_engine: null
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+exclude:
+  - cv/
+  - tools/
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor/

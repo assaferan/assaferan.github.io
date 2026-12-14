@@ -1,0 +1,13 @@
+---
+layout: page
+title: Teaching
+permalink: /teaching/
+---
+<ul class="entries">
+{% for c in site.data.teaching %}
+  <li class="entry">
+    <span class="entry-date">{{ c.term }}</span>
+    <span>{% if c.url != "" %}<a href="{{ c.url }}">{{ c.course }}</a>{% else %}{{ c.course }}{% endif %}, <span class="entry-meta">{{ c.place }}</span></span>
+  </li>
+{% endfor %}
+</ul>

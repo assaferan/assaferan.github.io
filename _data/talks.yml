@@ -1,0 +1,141 @@
+# Newest first. To add a talk, copy an entry and edit it.
+#   date:  "YYYY-MM"
+#   slides: link to slides/handout (put PDFs in /assets/talks/ and use "/assets/talks/file.pdf")
+
+- title: "AGNES scavenger hunt"
+  event: "Algebraic Geometry Northeastern Series (AGNES), Dartmouth"
+  event_url: "https://sites.google.com/site/agneshomepage/dartmouth-2024"
+  date: "2024-11"
+  slides: "https://math.mit.edu/~eranasaf/docs/AGNES_Scavenger_Hunt.pdf"
+
+- title: "Hilbert modular forms from orthogonal modular forms on quaternary lattices"
+  event: "Wesleyan Algebra and Number Theory Seminar"
+  event_url: "https://www.wesleyan.edu/mathcs/math/index.html"
+  date: "2024-10"
+  slides: "https://math.mit.edu/~eranasaf/docs/Hilbert%20Modular%20Forms%20from%20Orthogonal%20Modular%20Forms%20-%20handout.pdf"
+
+- title: "Hilbert modular forms from orthogonal modular forms on quaternary lattices"
+  event: "MIT Number Theory Seminar"
+  event_url: "https://math.mit.edu/nt/"
+  date: "2024-10"
+  slides: "https://math.mit.edu/~eranasaf/docs/Hilbert%20modular%20forms%20from%20orthogonal%20modular%20forms%20MIT%20-%20handout.pdf"
+
+- title: "Hilbert modular forms from orthogonal modular forms on quaternary lattices"
+  event: "Langenhop Lecture and SIU Math Conference"
+  event_url: "https://smss.siu.edu/events/langenhop-2024.php"
+  date: "2024-05"
+  slides: "https://math.mit.edu/~eranasaf/docs/Hilbert%20Modular%20Forms%20from%20Orthogonal%20Modular%20Forms%20-%20handout.pdf"
+
+- title: "Canonical rings of stacky surfaces"
+  event: "Dartmouth–UVM Math Day"
+  event_url: "https://math.dartmouth.edu/"
+  date: "2024-02"
+  slides: "https://math.mit.edu/~eranasaf/docs/Stacky%20Surface%20Dartmouth%20UVM%202024%20-%20Handout.pdf"
+
+- title: "Algebraic modular forms — from computations to insights"
+  event: "Simons Collaboration on Arithmetic Geometry, Number Theory, and Computation, Annual Meeting"
+  event_url: "https://www.simonsfoundation.org/event/simons-collaboration-on-arithmetic-geometry-number-theory-and-computation-annual-meeting-2024/"
+  date: "2024-01"
+  slides: "https://math.mit.edu/~eranasaf/docs/Simons_talk_Jan_2024-handout.pdf"
+
+- title: "Canonical rings of stacky surfaces"
+  event: "JMM 2024, AMS Special Session on Explicit Computation with Stacks"
+  event_url: "https://jointmathematicsmeetings.org/meetings/national/jmm2024/2300_program_ss103.html"
+  date: "2024-01"
+  slides: "https://math.mit.edu/~eranasaf/docs/Stacky%20Surface%20JMM%202024%20-%20Handout.pdf"
+
+- title: "Lattice methods in modularity"
+  event: "University of Haifa, Mathematics Colloquium"
+  event_url: "https://mathematics.haifa.ac.il"
+  date: "2023-12"
+  slides: "https://math.mit.edu/~eranasaf/docs/Lattice%20methods%20in%20modularity.pdf"
+
+- title: "Hilbert modular surfaces, revisited"
+  event: "Hebrew University of Jerusalem, Number Theory & Algebraic Geometry Seminar"
+  event_url: "https://mathematics.huji.ac.il/eventss/number-theory"
+  date: "2023-12"
+  slides: "https://math.mit.edu/~eranasaf/docs/Hilbert%20modular%20surfaces.pdf"
+
+- title: "Smooth plane models of modular curves"
+  event: "Brown Algebra, Number Theory and Algebraic Geometry Seminar"
+  event_url: "https://www.math.brown.edu/dabramov/SEMINAR/"
+  date: "2023-11"
+  slides: ""   # TODO: link was truncated on the old site
+
+- title: "Equations for modular curves"
+  event: "Dartmouth Algebra and Number Theory Seminar"
+  event_url: "https://math.dartmouth.edu/~zahlen/"
+  date: "2020-10"
+  slides: "https://math.mit.edu/~eranasaf/docs/Dartmouth%20AGNT%20seminar%2020201005.pdf"
+
+- title: "The canonical model of a Shimura variety"
+  event: "Dartmouth Reading Seminar"
+  event_url: "https://math.dartmouth.edu/~lesen/"
+  date: "2020-07"
+  slides: "https://math.mit.edu/~eranasaf/docs/CanonicalModelDefinition.pdf"
+
+- title: "General Shimura varieties"
+  event: "Dartmouth Reading Seminar"
+  event_url: "https://math.dartmouth.edu/~lesen/"
+  date: "2020-06"
+  slides: "https://math.mit.edu/~eranasaf/docs/General_Shimura_Varieties_talk.pdf"
+
+- title: "Motives"
+  event: "Dartmouth Reading Seminar"
+  event_url: "https://math.dartmouth.edu/~lesen/"
+  date: "2020-06"
+  slides: "https://math.mit.edu/~eranasaf/docs/Motives_talk_intersection_theory.pdf"
+
+- title: "The Siegel modular variety"
+  event: "Dartmouth Reading Seminar"
+  event_url: "https://math.dartmouth.edu/~lesen/"
+  date: "2020-04"
+  slides: "https://math.mit.edu/~eranasaf/docs/Siegel_Modular_Variety.pdf"
+
+- title: "Computing modular forms"
+  event: "Québec–Vermont Number Theory Seminar"
+  event_url: "https://dms.umontreal.ca/~qvnts/"
+  date: "2020-02"
+  slides: "https://math.mit.edu/~eranasaf/docs/Montreal_talk_200210.pdf"
+
+- title: "Diagrams mod $p$ and integral structures in representations of reductive groups of semisimple rank one"
+  event: "p-adic Langlands correspondence: a constructive and algorithmic approach, Rennes"
+  event_url: "https://www.lebesgue.fr/content/sem2019-clapclap"
+  date: "2019-09"
+  slides: ""   # TODO: link was truncated on the old site
+
+- title: "The Newton stratification on flag varieties"
+  event: "London Number Theory Study Group"
+  event_url: "http://wwwf.imperial.ac.uk/~buzzard/LNTS/lntsg.html"
+  date: "2019-06"
+  slides: "https://math.mit.edu/~eranasaf/docs/Newton_Stratification_on_Flag_Variety_0618.pdf"
+
+- title: "The complex realization of the derived Hecke algebra"
+  event: "London Number Theory Study Group"
+  event_url: "http://wwwf.imperial.ac.uk/~buzzard/LNTS/lntsg.html"
+  date: "2019-03"
+  slides: "https://math.mit.edu/~eranasaf/docs/Derived_Hecke_Algebra.pdf"
+
+- title: "Serre weight conjectures"
+  event: ""
+  event_url: ""
+  date: "2019-01"
+  slides: "https://math.mit.edu/~eranasaf/docs/Serre_Weight_Conjectures.pdf"
+
+- title: "Poster: the $p$-adic Langlands correspondence"
+  event: ""
+  event_url: ""
+  date: "2016-09"
+  slides: "https://math.mit.edu/~eranasaf/docs/HumboldtPoster.pdf"
+
+- title: "The $p$-adic local Langlands programme and invariant norms"
+  event: ""
+  event_url: ""
+  date: "2015-05"
+  slides: "https://math.mit.edu/~eranasaf/docs/Colloquium_talk_-_p-adic_Langlands.pdf"
+
+- title: "A criterion for integral structures in $p$-adic representations of $U_3(F)$"
+  event: ""
+  event_url: ""
+  date: "2015-03"
+  slides: "https://math.mit.edu/~eranasaf/docs/KudlaProgramTalk.pdf"

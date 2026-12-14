@@ -1,0 +1,46 @@
+# Basic information, used on the About page and in the CV.
+name: Eran Assaf
+position: Senior Intern, Zackay group
+institution: Weizmann Institute of Science
+department: Department of Particle Physics and Astrophysics
+address: Edna and K.B. Weissman Building of Physical Sciences, Weizmann Institute of Science, Rehovot 7610001, Israel
+email: eran.assaf@weizmann.ac.il
+github: assaferan
+# Optional; leave empty to hide
+arxiv: ""
+scholar: ""
+orcid: ""
+photo: ""   # e.g. /assets/img/eran.jpg
+
+# Research interests, shown on the About page and in the CV
+interests_current:
+  - Statistical and algorithmic methods for astrophysical discovery
+interests_previous:
+  - Computing modular forms (equations for modular curves, the paramodular conjecture, orthogonal modular forms)
+  - Algebraic number theory and representation theory
+  - The p-adic Langlands program
+  - Shimura varieties
+
+# Positions, newest first. Fill in the TODOs.
+positions:
+  - title: Senior Intern
+    place: Barak Zackay's group, Weizmann Institute of Science
+    years: "TODO–present"
+  - title: Research Scientist
+    place: Department of Mathematics, MIT
+    years: "TODO"
+  - title: TODO (position title)
+    place: Dartmouth College
+    years: "TODO"
+
+education:
+  - degree: PhD in Mathematics
+    place: The Hebrew University of Jerusalem
+    years: "TODO"
+    note: "Thesis: Existence of Invariant Norms in p-adic Representations of Reductive Groups"
+  - degree: BSc in Mathematics with Computer Science
+    place: Technion – Israel Institute of Technology
+    years: "TODO"
+    note: "Technion Excellence Program"
+
+thesis_url: "https://math.mit.edu/~eranasaf/docs/AssafEran_PhD%20thesis.pdf"

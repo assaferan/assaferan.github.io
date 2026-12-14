@@ -1,0 +1,15 @@
+---
+layout: page
+title: Blog
+permalink: /blog/
+---
+{% if site.posts.size > 0 %}
+<ul class="entries">
+  {% for post in site.posts %}
+  <li class="entry"><span class="entry-date">{{ post.date | date: '%b %-d, %Y' }}</span><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+  {% endfor %}
+</ul>
+<p class="note"><a href="{{ '/feed.xml' | relative_url }}">RSS feed</a></p>
+{% else %}
+<p class="note">No posts yet.</p>
+{% endif %}

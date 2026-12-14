@@ -1,0 +1,45 @@
+---
+layout: page
+title: Curriculum Vitae
+permalink: /cv/
+---
+{% assign p = site.data.profile %}
+<p><a class="tag" href="{{ '/assets/cv.pdf' | relative_url }}">Download PDF</a></p>
+
+<h2>Positions</h2>
+<ul class="entries">
+{% for x in p.positions %}
+  <li class="entry"><span class="entry-date">{{ x.years }}</span><span>{{ x.title }}, <span class="entry-meta">{{ x.place }}</span></span></li>
+{% endfor %}
+</ul>
+
+<h2>Education</h2>
+<ul class="entries">
+{% for x in p.education %}
+  <li class="entry"><span class="entry-date">{{ x.years }}</span><span>{{ x.degree }}, <span class="entry-meta">{{ x.place }}</span>{% if x.note %}<br><span class="entry-meta">{{ x.note }}</span>{% endif %}</span></li>
+{% endfor %}
+</ul>
+
+<h2>Publications</h2>
+<ol class="pubs">{% for pub in site.data.publications %}{% include pub.html p=pub %}{% endfor %}</ol>
+
+<h2>Talks</h2>
+<ul class="entries">
+{% for t in site.data.talks %}
+  <li class="entry"><span class="entry-date">{{ t.date | append: '-01' | date: '%b %Y' }}</span><span>{{ t.title }}{% if t.event != "" %}, <span class="entry-meta">{{ t.event }}</span>{% endif %}</span></li>
+{% endfor %}
+</ul>
+
+<h2>Teaching</h2>
+<ul class="entries">
+{% for c in site.data.teaching %}
+  <li class="entry"><span class="entry-date">{{ c.term }}</span><span>{{ c.course }}, <span class="entry-meta">{{ c.place }}</span></span></li>
+{% endfor %}
+</ul>
+
+<h2>Software</h2>
+<ul class="entries">
+{% for s in site.data.software %}
+  <li class="pub"><a href="{{ s.url }}">{{ s.name }}</a> — <span class="entry-meta">{{ s.description }}</span></li>
+{% endfor %}
+</ul>

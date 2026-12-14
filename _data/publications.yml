@@ -1,0 +1,151 @@
+# Newest first. To add a paper, copy an entry and edit it.
+#   with:   co-authors (leave empty for sole-author papers)
+#   venue:  journal or "arXiv preprint"
+#   status: preprint | published
+#   field:  astro | math | cs  (used for grouping)
+# Math in titles uses $...$ and works on the site and in the CV.
+
+- title: "Efficient enumeration of quadratic lattices"
+  with: "Victor Chen, Rohan Garg, Benny Wang"
+  venue: "arXiv preprint"
+  year: 2026
+  status: preprint
+  field: math
+  links:
+    - {name: arXiv, url: "https://arxiv.org/abs/2601.18990"}
+
+- title: "Tropicalizations of locally symmetric varieties"
+  with: "Madeline Brandt, Juliette Bruce, Melody Chan, Raluca Vlad"
+  venue: "arXiv preprint"
+  year: 2025
+  status: preprint
+  field: math
+  links:
+    - {name: arXiv, url: "https://arxiv.org/abs/2505.10504"}
+
+- title: "The Fibonacci zeta function and modular forms"
+  with: "Chan Ieong Kuan, David Lowry-Duda, Alexander Walker"
+  venue: "arXiv preprint"
+  year: 2025
+  status: preprint
+  field: math
+  links:
+    - {name: arXiv, url: "https://arxiv.org/abs/2502.01415"}
+
+- title: "The Fibonacci zeta function and continuation"
+  with: "Chan Ieong Kuan, David Lowry-Duda, Alexander Walker"
+  venue: "arXiv preprint"
+  year: 2024
+  status: preprint
+  field: math
+  links:
+    - {name: arXiv, url: "https://arxiv.org/abs/2412.13620"}
+
+- title: "A note on the trace formula"
+  with: ""
+  venue: "arXiv preprint"
+  year: 2024
+  status: preprint
+  field: math
+  links:
+    - {name: arXiv, url: "https://arxiv.org/abs/2311.03523"}
+
+- title: "A database of paramodular forms from quinary orthogonal modular forms"
+  with: "Watson Ladd, Gustavo Rama, Gonzalo Tornaría, John Voight"
+  venue: "Contemporary Mathematics 796 (2024), 285–312"
+  year: 2024
+  status: published
+  field: math
+  links:
+    - {name: PDF, url: "https://www.ams.org/books/conm/796/16004/conm796-16004.pdf"}
+
+- title: "A database of basic numerical invariants of Hilbert modular surfaces"
+  with: "Angelica Babei, Ben Breen, Edgar Costa, Juanita Duque-Rosero, Aleksander Horawa, Jean Kieffer, Avinash Kulkarni, Grant Molnar, Sam Schiavone, John Voight"
+  venue: "Contemporary Mathematics 796 (2024), 243–259"
+  year: 2024
+  status: published
+  field: math
+  links:
+    - {name: PDF, url: "https://www.ams.org/books/conm/796/16006/conm796-16006.pdf"}
+
+- title: "An asymptotic formula for the variance of the number of zeroes of a stationary Gaussian process"
+  with: "Jeremiah Buckley, Naomi Feldheim"
+  venue: "Probability Theory and Related Fields (2023)"
+  year: 2023
+  status: published
+  field: math
+  links:
+    - {name: Journal, url: "https://link.springer.com/article/10.1007/s00440-023-01218-4"}
+
+- title: "On smooth plane models for modular curves of Shimura type"
+  with: "Samuele Anni, Elisa Lorenzo García"
+  venue: "Research in Number Theory 9, 21 (2023)"
+  year: 2023
+  status: published
+  field: math
+  links:
+    - {name: DOI, url: "https://doi.org/10.1007/s40993-022-00409-7"}
+
+- title: "Definite orthogonal modular forms: computations, excursions and discoveries"
+  with: "Dan Fretwell, Colin Ingalls, Adam Logan, Spencer Secord, John Voight"
+  venue: "Research in Number Theory 8, 70 (2022)"
+  year: 2022
+  status: published
+  field: math
+  links:
+    - {name: DOI, url: "https://doi.org/10.1007/s40993-022-00373-2"}
+
+- title: "Computing classical modular forms for arbitrary congruence subgroups"
+  with: ""
+  venue: "Arithmetic Geometry, Number Theory and Computation, Simons Symposia, Springer (2022), 43–104"
+  year: 2022
+  status: published
+  field: math
+  links:
+    - {name: Book, url: "https://link.springer.com/book/10.1007/978-3-030-80914-0"}
+    - {name: Errata, url: "https://math.mit.edu/~eranasaf/docs/Errata_for_Computing_Modular_Forms.pdf"}
+
+- title: "Existence of invariant norms in $p$-adic representations of $\\mathrm{GL}_2(F)$ of large weights"
+  with: ""
+  venue: "Journal of Number Theory 224 (2021), 95–141"
+  year: 2021
+  status: published
+  field: math
+  links:
+    - {name: DOI, url: "https://doi.org/10.1016/j.jnt.2021.01.021"}
+
+- title: "Pay for a sliding Bloom filter and get counting, distinct elements, and entropy for free"
+  with: "Ran Ben Basat, Gil Einziger, Roy Friedman"
+  venue: "IEEE INFOCOM 2018"
+  year: 2018
+  status: published
+  field: cs
+  links:
+    - {name: IEEE, url: "https://ieeexplore.ieee.org/document/8485882"}
+
+- title: "Counting distinct elements over sliding windows"
+  with: "Ran Ben Basat, Gil Einziger, Roy Friedman, Yaron Kassner"
+  venue: "SYSTOR 2017, 10th ACM International Systems and Storage Conference"
+  year: 2017
+  status: published
+  field: cs
+  links:
+    - {name: ACM, url: "https://dl.acm.org/doi/10.1145/3078468.3078491"}
+
+- title: "Kirillov models and the Breuil–Schneider conjecture for $\\mathrm{GL}_2(F)$"
+  with: "David Kazhdan, Ehud de Shalit"
+  venue: "arXiv preprint"
+  year: 2013
+  status: preprint
+  field: math
+  links:
+    - {name: arXiv, url: "https://arxiv.org/abs/1302.3060"}
+
+- title: "Characterization of regular Diophantine quadruples"
+  with: "Shay Gueron"
+  venue: "Elemente der Mathematik (2001)"
+  year: 2001
+  status: published
+  field: math
+  links:
+    - {name: Journal, url: "https://link.springer.com/article/10.1007/s000170050090"}

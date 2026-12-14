@@ -1,0 +1,28 @@
+---
+layout: page
+title: Publications
+permalink: /publications/
+---
+{% assign astro = site.data.publications | where: "field", "astro" %}
+{% assign math = site.data.publications | where: "field", "math" %}
+{% assign cs = site.data.publications | where: "field", "cs" %}
+
+{% if astro.size > 0 %}
+<h2>Astrophysics</h2>
+<ol class="pubs">{% for pub in astro %}{% include pub.html p=pub %}{% endfor %}</ol>
+{% endif %}
+
+<h2>Number theory</h2>
+<ol class="pubs">{% for pub in math %}{% include pub.html p=pub %}{% endfor %}</ol>
+
+{% if cs.size > 0 %}
+<h2>Computer science</h2>
+<ol class="pubs">{% for pub in cs %}{% include pub.html p=pub %}{% endfor %}</ol>
+{% endif %}
+
+<h2>Thesis</h2>
+<ul class="entries">
+  <li class="pub"><span class="pub-title">Existence of invariant norms in $p$-adic representations of reductive groups.</span>
+  <span class="pub-venue">PhD thesis, The Hebrew University of Jerusalem.</span>
+  <a class="tag" href="{{ site.data.profile.thesis_url }}">PDF</a></li>
+</ul>

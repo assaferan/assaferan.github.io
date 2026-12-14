@@ -1,0 +1,17 @@
+---
+layout: page
+title: Talks
+permalink: /talks/
+---
+<ul class="entries">
+{% for t in site.data.talks %}
+  <li class="entry">
+    <span class="entry-date">{{ t.date | append: '-01' | date: '%b %Y' }}</span>
+    <span>
+      <span class="pub-title">{{ t.title }}</span>
+      {% if t.event != "" %}<br><span class="entry-meta">{% if t.event_url != "" %}<a href="{{ t.event_url }}">{{ t.event }}</a>{% else %}{{ t.event }}{% endif %}</span>{% endif %}
+      {% if t.slides != "" %}<br><a class="tag" href="{{ t.slides }}">Slides</a>{% endif %}
+    </span>
+  </li>
+{% endfor %}
+</ul>

@@ -1,0 +1,8 @@
+# Software and code. To add a project, copy an entry.
+- name: ModFrmGL2
+  description: "Modular symbols for arbitrary congruence subgroups (Magma package)."
+  url: "https://github.com/assaferan/ModFrmGL2"
+
+- name: ModFrmAlg
+  description: "Algebraic modular forms (Magma package)."
+  url: "https://github.com/assaferan/ModFrmAlg"

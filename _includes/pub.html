@@ -1,0 +1,6 @@
+<li class="pub">
+  <span class="pub-title">{{ include.p.title }}.</span>
+  {% if include.p.with and include.p.with != "" %}<span class="pub-with">With {{ include.p.with }}.</span>{% endif %}
+  <span class="pub-venue">{{ include.p.venue }}{% if include.p.status == 'preprint' %}, {{ include.p.year }}{% endif %}.</span>
+  {% for l in include.p.links %}<a class="tag" href="{{ l.url }}">{{ l.name }}</a>{% endfor %}
+</li>

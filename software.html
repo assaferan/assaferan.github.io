@@ -1,0 +1,11 @@
+---
+layout: page
+title: Software
+permalink: /software/
+---
+<p>I am a developer of the <a href="https://magma.maths.usyd.edu.au/">Magma</a> computational algebra system. More code is on <a href="https://github.com/{{ site.data.profile.github }}">GitHub</a>.</p>
+<ul class="entries">
+{% for s in site.data.software %}
+  <li class="pub"><a class="pub-title" href="{{ s.url }}">{{ s.name }}</a> — <span class="entry-meta">{{ s.description }}</span></li>
+{% endfor %}
+</ul>

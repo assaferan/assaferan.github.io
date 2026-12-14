@@ -1,0 +1,51 @@
+---
+layout: default
+title: About
+---
+{% assign p = site.data.profile %}
+<div class="intro">
+  {% if p.photo != "" %}<img src="{{ p.photo | relative_url }}" alt="Photo of {{ p.name }}">{% endif %}
+  <div>
+    <h1>{{ p.name }}</h1>
+    <p class="contact">
+      {{ p.position }}<br>
+      {{ p.department }}, {{ p.institution }}<br>
+      <a href="mailto:{{ p.email }}">{{ p.email }}</a>
+      {% if p.github != "" %} · <a href="https://github.com/{{ p.github }}">GitHub</a>{% endif %}
+      {% if p.arxiv != "" %} · <a href="{{ p.arxiv }}">arXiv</a>{% endif %}
+      {% if p.scholar != "" %} · <a href="{{ p.scholar }}">Google Scholar</a>{% endif %}
+      {% if p.orcid != "" %} · <a href="https://orcid.org/{{ p.orcid }}">ORCID</a>{% endif %}
+      · <a href="{{ '/cv/' | relative_url }}">CV</a>
+    </p>
+  </div>
+</div>
+
+{% capture bio %}
+I am a member of [Barak Zackay's group](https://www.weizmann.ac.il/particle/Zackay/) in the Department of Particle Physics and Astrophysics at the Weizmann Institute of Science. The group develops statistical and algorithmic methods for astrophysical discovery.
+
+<!-- TODO: one or two sentences about your own current astrophysics project -->
+
+Before moving to astrophysics I worked in number theory, most recently as a Research Scientist in the Department of Mathematics at MIT. My work there centred on computing modular forms: equations for modular curves, the paramodular conjecture, and orthogonal modular forms as a route to endoscopy in the Langlands program. I also worked on algebraic number theory, representation theory, the *p*-adic Langlands program and Shimura varieties. I am a [Magma](https://magma.maths.usyd.edu.au/) developer.
+{% endcapture %}
+{{ bio | markdownify }}
+
+<h2>Research interests</h2>
+<h3>Current</h3>
+<ul>{% for i in p.interests_current %}<li>{{ i }}</li>{% endfor %}</ul>
+<h3>Number theory</h3>
+<ul>{% for i in p.interests_previous %}<li>{{ i }}</li>{% endfor %}</ul>
+
+<h2>Recent papers</h2>
+<ol class="pubs">
+  {% for pub in site.data.publications limit:3 %}{% include pub.html p=pub %}{% endfor %}
+</ol>
+<p><a href="{{ '/publications/' | relative_url }}">All publications →</a></p>
+
+{% if site.posts.size > 0 %}
+<h2>Latest posts</h2>
+<ul class="entries">
+  {% for post in site.posts limit:3 %}
+  <li class="entry"><span class="entry-date">{{ post.date | date: '%b %Y' }}</span><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+  {% endfor %}
+</ul>
+{% endif %}
