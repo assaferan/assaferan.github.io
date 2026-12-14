@@ -6,12 +6,21 @@ permalink: /cv/
 {% assign p = site.data.profile %}
 <p><a class="tag" href="{{ '/assets/cv.pdf' | relative_url }}">Download PDF</a></p>
 
-<h2>Positions</h2>
+<h2>Academic positions</h2>
 <ul class="entries">
 {% for x in p.positions %}
   <li class="entry"><span class="entry-date">{{ x.years }}</span><span>{{ x.title }}, <span class="entry-meta">{{ x.place }}</span></span></li>
 {% endfor %}
 </ul>
+
+{% if p.industry %}
+<h2>Industry</h2>
+<ul class="entries">
+{% for x in p.industry %}
+  <li class="entry"><span class="entry-date">{{ x.years }}</span><span>{{ x.title }}, <span class="entry-meta">{{ x.place }}</span></span></li>
+{% endfor %}
+</ul>
+{% endif %}
 
 <h2>Education</h2>
 <ul class="entries">

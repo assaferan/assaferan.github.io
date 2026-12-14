@@ -90,9 +90,14 @@ def main():
     a(r" \textperiodcentered{} ".join(contact))
     a("")
 
-    a(r"\section*{Positions}")
+    a(r"\section*{Academic positions}")
     for x in p.get("positions", []):
         a(r"\entry{%s}{%s, %s}" % (esc(x["years"]), esc(x["title"]), esc(x["place"])))
+
+    if p.get("industry"):
+        a(r"\section*{Industry}")
+        for x in p["industry"]:
+            a(r"\entry{%s}{%s, %s}" % (esc(x["years"]), esc(x["title"]), esc(x["place"])))
 
     a(r"\section*{Education}")
     for x in p.get("education", []):
@@ -100,7 +105,7 @@ def main():
         a(r"\entry{%s}{%s, %s%s}" % (esc(x["years"]), esc(x["degree"]), esc(x["place"]), note))
 
     a(r"\section*{Research interests}")
-    a(esc("; ".join(p.get("interests_current", []))) + r".\\[0.5ex]")
+    a(esc(". ".join(p.get("interests_current", []))) + r".\\[0.5ex]")
     a(r"\emph{Number theory:} " + esc("; ".join(p.get("interests_previous", []))) + ".")
 
     groups = [("astro", "Astrophysics"), ("math", "Number theory"), ("cs", "Computer science")]

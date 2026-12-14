@@ -14,6 +14,7 @@ photo: ""   # e.g. /assets/img/eran.jpg
 
 # Research interests, shown on the About page and in the CV
 interests_current:
+  - Pruning algorithms for coherent signal detection, such as searches for binary pulsars
   - Statistical and algorithmic methods for astrophysical discovery
 interests_previous:
   - Computing modular forms (equations for modular curves, the paramodular conjecture, orthogonal modular forms)
@@ -21,26 +22,44 @@ interests_previous:
   - The p-adic Langlands program
   - Shimura varieties
 
-# Positions, newest first. Fill in the TODOs.
+# Academic positions, newest first.
 positions:
   - title: Senior Intern
     place: Barak Zackay's group, Weizmann Institute of Science
-    years: "TODO–present"
+    years: "2026–present"
   - title: Research Scientist
     place: Department of Mathematics, MIT
-    years: "TODO"
-  - title: TODO (position title)
-    place: Dartmouth College
-    years: "TODO"
+    years: "2024–2026"
+  - title: Research Associate (Postdoc)
+    place: Department of Mathematics, Dartmouth College
+    years: "2019–2024"
+  - title: Research Associate
+    place: King's College London
+    years: "2018–2019"
+  - title: Teaching Assistant
+    place: The Hebrew University of Jerusalem
+    years: "2013–2016"
+
+# Industry positions, newest first.
+industry:
+  - title: Algorithm Developer
+    place: Final, Israel
+    years: "2016–2018"
+  - title: Team Leader
+    place: Israel Ministry of Defense
+    years: "2010–2013"
 
 education:
   - degree: PhD in Mathematics
-    place: The Hebrew University of Jerusalem
-    years: "TODO"
+    place: "The Hebrew University of Jerusalem (advisor: Ehud de Shalit)"
+    years: "2018"
     note: "Thesis: Existence of Invariant Norms in p-adic Representations of Reductive Groups"
-  - degree: BSc in Mathematics with Computer Science
+  - degree: MSc in Mathematics and Computer Science
+    place: University of Haifa
+    years: "2007"
+  - degree: BA in Mathematics with Computer Science
     place: Technion – Israel Institute of Technology
-    years: "TODO"
-    note: "Technion Excellence Program"
+    years: "2003"
+    note: "Technion Excellence Program, 2001–2002"
 
 thesis_url: "/assets/docs/AssafEran_PhD_thesis.pdf"

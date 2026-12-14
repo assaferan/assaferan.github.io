@@ -3,6 +3,7 @@ and point the links in _data/*.yml (and profile thesis_url) at the local copies.
 
 Run from the repository root:  python tools/fetch_mit_pdfs.py
 Only links that download successfully are rewritten.
+Re-running is safe: links already pointing to /assets/docs/ are left alone.
 """
 import re
 import urllib.parse
