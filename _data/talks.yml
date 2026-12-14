@@ -132,7 +132,7 @@
   event: ""
   event_url: ""
   date: "2015-05"
-  slides: "https://math.mit.edu/~eranasaf/docs/Coloquium_talk_-_p-adic_Langlands.pdf"
+  slides: "/assets/docs/Coloquium_talk_-_p-adic_Langlands.pdf"
 
 - title: "A criterion for integral structures in $p$-adic representations of $U_3(F)$"
   event: ""
