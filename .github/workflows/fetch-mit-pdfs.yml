@@ -1,0 +1,29 @@
+name: Copy PDFs from old MIT page (one-time)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [tools/fetch_mit_pdfs.py]
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download PDFs and rewrite links
+        run: python tools/fetch_mit_pdfs.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git add assets/docs _data
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "Copy PDFs from MIT homepage into the site"
+          git push
