@@ -103,7 +103,7 @@
   field: math
   links:
     - {name: Book, url: "https://link.springer.com/book/10.1007/978-3-030-80914-0"}
-    - {name: Errata, url: "https://math.mit.edu/~eranasaf/docs/Errata_for_Computing_Modular_Forms.pdf"}
+    - {name: Errata, url: "/assets/docs/Errata_for_Computing_Modular_Forms.pdf"}
 
 - title: "Existence of invariant norms in $p$-adic representations of $\\mathrm{GL}_2(F)$ of large weights"
   with: ""
