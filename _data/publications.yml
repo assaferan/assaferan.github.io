@@ -5,6 +5,33 @@
 #   field:  astro | math | cs  (used for grouping)
 # Math in titles uses $...$ and works on the site and in the CV.
 
+- title: "Level structures on tropical abelian varieties"
+  with: "Madeline Brandt, Juliette Bruce, Melody Chan, Raluca Vlad"
+  venue: "arXiv preprint"
+  year: 2026
+  status: preprint
+  field: math
+  links:
+    - {name: arXiv, url: "https://arxiv.org/abs/2609.14895"}
+
+- title: "Exceptional points on Atkin–Lehner quotients"
+  with: "Sachi Hashimoto, Ari Shnidman"
+  venue: "arXiv preprint"
+  year: 2026
+  status: preprint
+  field: math
+  links:
+    - {name: arXiv, url: "https://arxiv.org/abs/2609.00516"}
+
+- title: "Hyperelliptic Atkin–Lehner quotients of Shimura curves"
+  with: "Sachi Hashimoto"
+  venue: "arXiv preprint"
+  year: 2026
+  status: preprint
+  field: math
+  links:
+    - {name: arXiv, url: "https://arxiv.org/abs/2606.25153"}
+
 - title: "Efficient enumeration of quadratic lattices"
   with: "Victor Chen, Rohan Garg, Benny Wang"
   venue: "arXiv preprint"
@@ -58,6 +85,7 @@
   field: math
   links:
     - {name: PDF, url: "https://www.ams.org/books/conm/796/16004/conm796-16004.pdf"}
+    - {name: arXiv, url: "https://arxiv.org/abs/2308.09824"}
 
 - title: "A database of basic numerical invariants of Hilbert modular surfaces"
   with: "Angelica Babei, Ben Breen, Edgar Costa, Juanita Duque-Rosero, Aleksander Horawa, Jean Kieffer, Avinash Kulkarni, Grant Molnar, Sam Schiavone, John Voight"
@@ -67,6 +95,7 @@
   field: math
   links:
     - {name: PDF, url: "https://www.ams.org/books/conm/796/16006/conm796-16006.pdf"}
+    - {name: arXiv, url: "https://arxiv.org/abs/2301.10302"}
 
 - title: "An asymptotic formula for the variance of the number of zeroes of a stationary Gaussian process"
   with: "Jeremiah Buckley, Naomi Feldheim"
@@ -76,6 +105,7 @@
   field: math
   links:
     - {name: Journal, url: "https://link.springer.com/article/10.1007/s00440-023-01218-4"}
+    - {name: arXiv, url: "https://arxiv.org/abs/2101.04052"}
 
 - title: "On smooth plane models for modular curves of Shimura type"
   with: "Samuele Anni, Elisa Lorenzo García"
@@ -85,6 +115,7 @@
   field: math
   links:
     - {name: DOI, url: "https://doi.org/10.1007/s40993-022-00409-7"}
+    - {name: arXiv, url: "https://arxiv.org/abs/2203.06370"}
 
 - title: "Definite orthogonal modular forms: computations, excursions and discoveries"
   with: "Dan Fretwell, Colin Ingalls, Adam Logan, Spencer Secord, John Voight"
@@ -94,6 +125,7 @@
   field: math
   links:
     - {name: DOI, url: "https://doi.org/10.1007/s40993-022-00373-2"}
+    - {name: arXiv, url: "https://arxiv.org/abs/2203.06405"}
 
 - title: "Computing classical modular forms for arbitrary congruence subgroups"
   with: ""
@@ -104,6 +136,7 @@
   links:
     - {name: Book, url: "https://link.springer.com/book/10.1007/978-3-030-80914-0"}
     - {name: Errata, url: "/assets/docs/Errata_for_Computing_Modular_Forms.pdf"}
+    - {name: arXiv, url: "https://arxiv.org/abs/2002.07212"}
 
 - title: "Existence of invariant norms in $p$-adic representations of $\\mathrm{GL}_2(F)$ of large weights"
   with: ""
@@ -113,6 +146,7 @@
   field: math
   links:
     - {name: DOI, url: "https://doi.org/10.1016/j.jnt.2021.01.021"}
+    - {name: arXiv, url: "https://arxiv.org/abs/1711.06314"}
 
 - title: "Pay for a sliding Bloom filter and get counting, distinct elements, and entropy for free"
   with: "Ran Ben Basat, Gil Einziger, Roy Friedman"
@@ -122,6 +156,7 @@
   field: cs
   links:
     - {name: IEEE, url: "https://ieeexplore.ieee.org/document/8485882"}
+    - {name: arXiv, url: "https://arxiv.org/abs/1712.01779"}
 
 - title: "Counting distinct elements over sliding windows"
   with: "Ran Ben Basat, Gil Einziger, Roy Friedman, Yaron Kassner"
